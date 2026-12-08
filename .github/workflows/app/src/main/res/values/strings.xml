@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Assistente de Corridas</string>
+    <string name="accessibility_service_label">Assistente de Corridas (Leitura)</string>
+    <string name="accessibility_service_description">Lê apenas os textos dos cartões de solicitação do Uber Driver para anunciá-los por voz ao motorista. Não realiza cliques, gestos nem coleta dados pessoais.</string>
+    <string name="notification_channel_name">Monitoramento de Corridas</string>
+    <string name="notification_channel_desc">Notificação persistente enquanto o monitoramento de cartões estiver ativo em segundo plano.</string>
+    <string name="dashcam_channel_name">Gravação de Segurança (Dashcam)</string>
+    <string name="dashcam_channel_desc">Notificação persistente exibida durante a gravação local em segmentos de 2 minutos.</string>
+</resources>
